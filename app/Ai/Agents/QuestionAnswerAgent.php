@@ -22,7 +22,7 @@ class QuestionAnswerAgent implements Agent
 
     public function model(): string
     {
-        return config('telegram-bot.ai.model_fast', 'qwen/qwen3.6-35b-a3b');
+        return config('telegram-bot.ai.model_fast', 'qwen/qwen4-35b-a3b');
     }
 
     /**
